@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">One UI Volume</string>
+    <string name="tile_label">Anti Mabok</string>
+    <string name="service_desc">Dipakai untuk menampilkan panel volume di atas layar, mendeteksi tombol volume fisik, geseran dari tepi layar, dan titik peredam mabok kendaraan.</string>
+</resources>
